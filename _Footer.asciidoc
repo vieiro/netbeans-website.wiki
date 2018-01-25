@@ -1,0 +1,22 @@
+== About Apache NetBeans
+
+Apache NetBeans is an effort undergoing incubation at The Apache Software
+Foundation (ASF).
+
+Incubation is required of all newly accepted projects until a further review
+indicates that the infrastructure, communications, and decision making process
+have stabilized in a manner consistent with other successful ASF projects.
+
+While incubation status is not necessarily a reflection of the completeness or
+stability of the code, it does indicate that the project has yet to be fully
+endorsed by the ASF. 
+
+== About the Apache NetBeans Wiki
+
+This wiki is an experiment pending Apache NetBeans Community approval.
+
+== Contributing
+
+The Apache NetBeans Community is still experimenting on how to best contribute to this wiki.
+
+
